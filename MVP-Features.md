@@ -6,4 +6,3 @@
  - Google (Facebook, coming soon!) OAuth makes it easy to convince your friends to make an account. 
 
 
-#make front end routes 
